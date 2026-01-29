@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    int age = 22;
+    char last_name = 'p';
+    float marks;
+    printf("My name is Neeraj");
+    printf("\nMy last name is %c", last_name);
+    printf("\nMy age is:%d",age);
+    printf("\nWhat is your marks in physics?");  
+    scanf("%f", &marks);
+    printf("\nMy physics mark is %f", marks);
+    return 0;
+}
